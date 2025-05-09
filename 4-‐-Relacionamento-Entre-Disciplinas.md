@@ -8,6 +8,7 @@ orientada a objetos.
 Figura 7 - Classes modelos dos gráficos.
  
 ![imagem 7](https://github.com/user-attachments/assets/a56fddeb-4b66-42ac-a37c-2a2253615477)
+
 1. 
 Fonte: Acervo dos autores. 
 Inicialmente, foi criada uma classe abstrata responsável por coletar e 
