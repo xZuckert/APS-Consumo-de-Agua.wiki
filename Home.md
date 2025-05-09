@@ -16,7 +16,7 @@ das informações do usuário.
  
 Palavras-chave: Consumo, água, Java, JavaFx, MySQL. 
 
-## Abstract
+## Project Abstract
 
 The purpose of this work was to create an application for controlling water 
 consumption, which was developed with the aim of facilitating the management of 
