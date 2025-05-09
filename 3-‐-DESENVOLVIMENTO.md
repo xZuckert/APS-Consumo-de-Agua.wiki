@@ -56,8 +56,11 @@ interface gráfica e os dados, garantindo a execução correta das operações.
 A combinação entre a interface gráfica intuitiva, a lógica bem estruturada, o 
 acesso eficiente aos dados e a organização modular do código resultou em um 
 aplicativo funcional, didático e alinhado com os objetivos definidos no projeto. 
+
 Figura 1 - Scene Builder. 
  
+![imagem 1](https://github.com/user-attachments/assets/7c2fde0f-a22f-46df-b9f1-e79c4d6f3c22)
+
 Fonte: Acervo dos autores. 
 ## 3.3 - Organização do projeto 
 Inicialmente, a aplicação estava sendo desenvolvida de forma simples, com 
@@ -151,11 +154,17 @@ interações, mas sem realizar nenhuma lógica de negócios.
 ● Controller (Controlador): Intermediário entre o Modelo e a Interface. Ele 
 processa as entradas do usuário, atualiza o Modelo e reflete mudanças 
 na View. 
+
 Figura 2 - Classes Models e Controllers. 
  
+![imagem 2](https://github.com/user-attachments/assets/03d09d22-134e-45b5-97c7-ff24d8133d54)
+
 Fonte: Acervo dos Autores. 
+
 Figura 3 - Arquivo fxml. 
  
+![imagem 3](https://github.com/user-attachments/assets/181d1dfc-fe0e-481c-aeb6-3fb4811bb126)
+
 Fonte: Acervo dos Autores 
 ### 3.3.3 - Padrões de projeto (Design Patterns) 
 Os padrões de design fornecem soluções comprovadas para problemas 
@@ -222,8 +231,11 @@ aplicado na classe AppModel, que atua como um componente central, responsável
 por gerenciar e facilitar a comunicação entre as demais classes da aplicação, 
 garantindo que apenas uma instância dessa classe exista durante a execução do 
 sistema. 
+
 Figura 4 - Classe AppModel. 
  
+![imagem 4](https://github.com/user-attachments/assets/de9bbea0-275d-411c-8617-7ce916713d96)
+
 Fonte: Acervo dos autores. 
  
 Para a criação dos diferentes tipos de gráficos, foi utilizado o padrão de 
@@ -231,8 +243,11 @@ projeto Factory Method, aliado aos princípios da programação orientada a obje
 Esse padrão permite ao sistema instanciar dinamicamente o tipo de gráfico desejado 
 pelo usuário, promovendo flexibilidade e facilitando a manutenção e expansão do 
 código. 
+
 Figura 5 - Classe GraficoFactory. 
  
+![imagem 5](https://github.com/user-attachments/assets/a87e4656-ea79-43b9-a5fa-de20d3a48692)
+
 Fonte: Acervo dos autores. 
 O JavaFX adota o padrão de projeto Observer na manipulação dos dados 
 utilizados em gráficos, permitindo que alterações nos dados sejam refletidas 
@@ -240,8 +255,11 @@ automaticamente na interface. Aproveitando essa característica, a aplicação
 implementa uma estrutura de cache HashMap, onde os dados observáveis são 
 armazenados juntamente com uma chave representando o ano do gráfico 
 correspondente. 
+
 Figura 6 - ObservableList contendo dados dos gráficos. 
  
+![imagem 6](https://github.com/user-attachments/assets/31c6da0a-11af-47ed-ada4-2705388f42c2)
+
 Fonte: Acervo dos autores. 
  
 ## 3.4 - Persistência de dados 
